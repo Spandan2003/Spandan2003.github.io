@@ -65,7 +65,7 @@ Each source is `_work/<slug>.md`. An item may appear on multiple indexes, but it
 
 - `assets/img/portrait.webp` is a 640px derivative of the existing public `prof_pic.jpg`; the original remains available.
 - Existing `assets/pdf/`, project/research images, videos, slides, `CV.pdf`, favicon.ico, and Google verification file retain their paths.
-- Root CV.pdf remains available for URL compatibility; it is not currently promoted by the UI.
+- Root CV.pdf is the owner-updated public CV; profile.cv_pdf controls its download promotion and native inline preview on /CV/.
 - Old `assets/css/main.scss` is excluded from builds. New styling uses portfolio.css.
 - Developer docs, AGENTS.md, README, scripts, dependencies, private review/tool folders, and legacy example collections are excluded through `_config.yml`.
 - Git ignore rules and Jekyll exclusions are separate controls. Check both when adding tooling or private material.

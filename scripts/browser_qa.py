@@ -73,8 +73,11 @@ try:
             page.get_by_role("button",name="ML systems",exact=True).click()
             assert page.locator(".work-card:visible").count() == 1
             assert "1 project shown" in page.locator("[data-filter-status]").inner_text()
+            # Filtering can bring lazy archive images into view; let those requests finish.
+            page.wait_for_load_state("networkidle")
             page.get_by_role("button",name="All work",exact=True).click()
             assert page.locator(".work-card:visible").count() == 8
+            page.wait_for_load_state("networkidle")
             page.goto(BASE + "/publications/")
             page.locator("details").first.locator("summary").click()
             page.evaluate("Object.defineProperty(navigator, 'clipboard', {value: {writeText: async () => {throw new Error('blocked')}}})")

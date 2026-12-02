@@ -40,6 +40,8 @@ A good body explains the problem, approach, personal contribution, and evaluatio
 
 Homepage selection uses `featured: true` then `priority`. Research indexes group canonical records by domain; the project index renders all work, with optional client-side filters. An item listed in several places must still link to its single permalink.
 
+Work cards display the first two resource links (for example, Paper and Code); detail pages display the full link group. Keep the original collaborative repository as the code destination when it is the canonical source, and distinguish the team implementation from personal contributions.
+
 Keep unapproved drafts outside the public repository. This project has no separate approval workflow or protected draft collection; a new ordinary work record can appear in indexes immediately.
 
 ## Publications
@@ -52,7 +54,7 @@ Prefer official proceedings/manuscripts over stale summaries. Keep detector metr
 
 ## CV, contact, and figures
 
-A blank `profile.cv_pdf` intentionally produces a request-by-email action. Only set a PDF path after the owner approves a public version and its contact details. Never export a private master resume as the public CV. Preserve the established /CV/ page and old asset URLs unless migration is explicitly authorized.
+A blank `profile.cv_pdf` intentionally produces a request-by-email action. Only set a PDF path after the owner approves a public version and its contact details. Never export a private master resume as the public CV. When a public PDF is configured, the homepage download action and CV-page inline preview use that same path. Keep the direct PDF fallback link for browsers without embedded PDF support. Preserve the established /CV/ page and old asset URLs unless migration is explicitly authorized.
 
 Keep degree/role/status text explicit; do not automatically mark a degree completed based on the date. Confirm changes to durable contact information.
 

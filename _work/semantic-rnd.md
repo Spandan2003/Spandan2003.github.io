@@ -1,6 +1,6 @@
 ---
 title: "Semantic RND"
-summary: "Semantic curiosity as an intrinsic reward for language-model mathematical reasoning."
+summary: "Semantic novelty estimation and normalized intrinsic rewards for language-model reinforcement learning."
 category: "LLM learning"
 domain: "llm"
 status: "Research project"
@@ -14,8 +14,8 @@ priority: 6
 diagram: "curiosity"
 diagram_alt: "Reasoning trajectories are mapped to semantic novelty rewards that feed policy optimization."
 caption: "Schematic of a curiosity-driven learning loop. It does not depict measured reasoning gains or a specific training trace."
-evidence: "Random Network Distillation · GRPO · LoRA"
-links: []
+evidence: "Semantic encoders · RND · reward normalization"
+links: [{"label": "Code", "url": "https://github.com/k-rt-k/CuriousLLMs"}]
 sections: [{"id":"problem","title":"Problem"},{"id":"approach","title":"Approach"},{"id":"my-contribution","title":"My contribution"},{"id":"evaluation-perspective","title":"Evaluation perspective"}]
 slug: "semantic-rnd"
 permalink: "/projects/semantic-rnd/"
@@ -23,22 +23,26 @@ permalink: "/projects/semantic-rnd/"
 
 ## Problem
 
-Correctness rewards tell a reasoning model whether an answer succeeded, but they say less about the diversity of the reasoning paths it explored. A curiosity reward offers another training signal: how unfamiliar a trajectory appears in a chosen representation space.
+Correctness rewards tell a reasoning model whether an answer succeeded, but they say less about the range of reasoning paths explored. A curiosity reward offers another signal: how unfamiliar a response appears in a semantic representation space.
 
-Semantic RND studies this idea for mathematical reasoning with language models.
+Semantic RND is part of the collaborative CuriousLLMs project, which explores semantic novelty and intrinsic rewards for language-model reinforcement learning.
 
 ## Approach
 
-Random Network Distillation estimates novelty through a prediction task involving a fixed target network and a learned predictor. Here, the novelty signal is tied to semantic representations of reasoning trajectories and integrated with Group Relative Policy Optimization.
+A transformer encoder maps problem–response pairs into embeddings. A frozen, randomly initialized target network and a trainable predictor operate on those representations; their prediction error supplies the novelty signal.
 
-The central design question is what should count as novel. Surface variation in text may not correspond to a different mathematical strategy, while a useful new strategy may share language with familiar reasoning.
+The implementation separates embedding normalization from reward normalization. Optional embedding statistics are initialized and frozen, keeping a consistent input representation as the predictor learns. Intrinsic rewards use running statistics and groupwise normalization to control their scale.
+
+The project also includes training code for incorporating curiosity rewards into language-model reinforcement learning. Novelty must be interpreted alongside task correctness: a different response is not necessarily a better one.
 
 ## My contribution
 
-I brought together semantic representations, RND-style intrinsic rewards, and LoRA-based language-model post-training. The experimentation examined choices in embedding representations, novelty estimation, reward normalization, and training stability.
+I contributed the encoder and Semantic RND implementation, normalization, and RND experiments. My work focused on how pooling, embedding representations, predictor learning, and reward scaling affect the novelty signal.
+
+The original collaborative repository contains the inspectable [encoder](https://github.com/k-rt-k/CuriousLLMs/blob/main/encoder.py) and [RND components](https://github.com/k-rt-k/CuriousLLMs/blob/main/rnd.py), along with experiment notebooks and training integration.
 
 ## Evaluation perspective
 
-An intrinsic reward should be evaluated against correctness and generalization, not rewarded diversity alone. Useful comparisons include a consistent GRPO baseline, held-out reasoning problems, and checks for sensitivity to representation choices.
+Component-level novelty behavior and end-to-end reasoning accuracy answer different questions. Useful checks include whether predictor error falls on familiar examples, whether scores remain comparable as training progresses, and whether reward normalization preserves meaningful differences between responses.
 
-The project examined mathematical reasoning tasks, including AIME-style evaluation. The emphasis is on assessing the reward's effect on both reasoning diversity and correctness.
+A reasoning evaluation also needs held-out problems, consistent baselines, and checks for sensitivity to the chosen representation. The component experiments investigate reward behavior; reasoning accuracy requires a separate end-to-end comparison.

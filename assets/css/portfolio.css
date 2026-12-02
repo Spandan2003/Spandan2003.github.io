@@ -1394,3 +1394,20 @@ figure { margin: 0; }
 
 /* Breadcrumb links must remain identifiable independently of color. */
 .case-breadcrumb a { text-decoration: underline; }
+
+/* Native PDF preview with a direct-link fallback for unsupported browsers. */
+.cv-preview {
+  display: block;
+  width: 100%;
+  height: min(85vh, 1000px);
+  min-height: 480px;
+  margin: 24px 0 12px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--surface);
+}
+.cv-preview-note {
+  color: var(--muted);
+  font-size: .875rem;
+  margin-bottom: 40px;
+}

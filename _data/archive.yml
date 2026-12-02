@@ -3,10 +3,10 @@
   image: "/assets/img/research/noiseinject.png"
   alt: "Sequence-model training illustration from the original project"
   links: [{"label":"Report","url":"/assets/pdf/research/noiseinject.pdf"},{"label":"Code","url":"https://github.com/Nahush-27/Effect-of-Noise-Injection-in-Sequential-models"}]
-- title: "JPEG image compression"
-  summary: "A transform-and-reconstruction pipeline for studying frequency-domain compression and image quality."
+- title: "JPEG-inspired grayscale codec"
+  summary: "A Python grayscale codec using block-DCT compression, quantization, zigzag ordering, Huffman coding, and reconstruction."
   image: "/assets/img/project/jpeg.png"
-  alt: "JPEG image compression project example"
+  alt: "JPEG-inspired image compression project example"
   links: [{"label":"Code","url":"https://github.com/Spandan2003/jpeg-image-compression"}]
 - title: "VanGoghAI"
   summary: "VGG-based neural style transfer, balancing content features and Gram-matrix style objectives."
@@ -14,7 +14,7 @@
   alt: "Neural style-transfer output from VanGoghAI"
   links: [{"label":"Code","url":"https://github.com/Spandan2003/neural-style-transfer-art"}]
 - title: "DeepCarlsen"
-  summary: "A learned chess-position evaluator combined with alpha–beta game-tree search."
+  summary: "An educational prototype using handcrafted board features and a TensorFlow position evaluator to explore chess move selection."
   image: "/assets/img/project/deepcarlsen.png"
   alt: "DeepCarlsen chess project illustration"
   links: [{"label":"Code","url":"https://github.com/Spandan2003/soc23-DeepCarlsen"}]

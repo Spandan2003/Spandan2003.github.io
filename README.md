@@ -57,7 +57,7 @@ Add one record to the corresponding `_data/*.yml` file. Publication records requ
 
 ### Replace the CV or portrait
 
-Only use an approved public CV with contact details reviewed for disclosure. Place it at a stable PDF URL and set `cv_pdf` in `_data/profile.yml`. A blank value suppresses all download buttons and provides an email request instead. The existing `/CV.pdf` is preserved for compatibility and is not promoted.
+Only use an approved public CV with contact details reviewed for disclosure. Place it at a stable PDF URL and set `cv_pdf` in `_data/profile.yml`. A blank value suppresses download buttons and the inline preview, providing an email request instead. The current public CV is served from `/CV.pdf`; the homepage download and CV-page preview use the same configured asset.
 
 The existing public portrait is preserved, with a 640px WebP derivative used by the new layouts. Set `portrait` to change it. Keep dimensions and descriptive alt text.
 
@@ -68,7 +68,7 @@ The existing public portrait is preserved, with a 640px WebP derivative used by 
 | `/` | Redesigned homepage |
 | `/projects/` | Curated work index plus earlier-project archive |
 | `/CV/` | Current CV/contact landing page |
-| `/CV.pdf` | Original file retained, no new download links |
+| `/CV.pdf` | Owner-updated public PDF, used by the preview and download links |
 | `/work/` | Static redirect with a fallback link to `/experience/` |
 | `/courses/` | Curated coursework page |
 | `/blog/` | Useful links to research, publications, and projects |
