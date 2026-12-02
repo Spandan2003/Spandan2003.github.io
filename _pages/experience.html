@@ -1,0 +1,10 @@
+---
+layout: page
+title: Experience
+eyebrow: Research, industry & education
+description: A path through machine learning research, applied systems, and engineering physics.
+permalink: /experience/
+---
+<div class="experience-layout"><section aria-labelledby="appointments"><h2 id="appointments">Research & industry</h2><ol class="timeline">{% for item in site.data.experience %}<li><span class="date">{{ item.dates }}</span><h3>{{ item.organization }}</h3><p class="role">{{ item.role }}</p><p class="summary">{{ item.summary }}</p></li>{% endfor %}</ol></section>
+<section aria-labelledby="education"><h2 id="education">Education</h2><div class="education-group">{% include education.html %}</div></section></div>
+<div class="prose subheading"><h2 id="teaching">Teaching & service</h2><p>At IIT Bombay, I served as a teaching assistant for Optimization in Machine Learning; Speech, NLP and the Web; Introduction to Quantum Physics; and Differential Equations I.</p><p>Teaching has been a useful complement to research: explaining an idea clearly often exposes the assumptions that deserve a closer look.</p><h2 id="awards">Recognition</h2><ul><li>Undergraduate Research Award, IIT Bombay (2024)</li><li>Mrs. Charusheela Dange Award, IIT Bombay (2025)</li></ul><p>For academic topics, see my <a href="{{ '/courses/' | relative_url }}">selected coursework</a>.</p></div>

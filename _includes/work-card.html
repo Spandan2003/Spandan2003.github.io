@@ -1,0 +1,10 @@
+<article class="work-card" data-category="{{ include.work.domain }}">
+  <div class="work-figure" aria-hidden="true">{% include diagram.html kind=include.work.diagram %}</div>
+  <div class="card-body">
+    <p class="card-meta">{{ include.work.category }} · {{ include.work.status }}</p>
+    <h3><a href="{{ include.work.url | relative_url }}">{{ include.work.title }}</a></h3>
+    <p class="card-summary">{{ include.work.summary }}</p>
+    <p class="card-evidence">{{ include.work.evidence }}</p>
+    <div class="card-links"><a href="{{ include.work.url | relative_url }}">Read case study<span class="sr-only">: {{ include.work.title }}</span></a>{% for link in include.work.links limit: 1 %}<a href="{{ link.url | relative_url }}">{{ link.label }}<span class="sr-only">: {{ include.work.title }}</span></a>{% endfor %}</div>
+  </div>
+</article>

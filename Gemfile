@@ -1,15 +1,8 @@
 source 'https://rubygems.org'
-group :jekyll_plugins do
-    gem 'jekyll'
-    gem 'jekyll-email-protect'
-    gem 'jekyll-feed'
-    gem 'jekyll-github-metadata'
-    gem 'jekyll-paginate-v2'
-    gem 'jekyll-scholar'
-    gem 'jekyll-twitter-plugin'
-    gem 'jekyll-sitemap'
-    gem 'jemoji'
-    gem 'unicode_utils'
-    gem 'webrick'
-    gem 'jekyll-seo-tag'
-end
+
+# Match GitHub Pages' supported Jekyll and Markdown engine.
+gem 'jekyll', '~> 3.10.0'
+gem 'kramdown', '~> 2.4.0'
+gem 'kramdown-parser-gfm', '~> 1.1.0'
+gem 'jekyll-sitemap', '~> 1.4'
+gem 'webrick', '~> 1.9'

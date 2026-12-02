@@ -1,0 +1,12 @@
+- title: Sequence & time-series models
+  text: Learning representations that reflect the structure of sequential data. I am interested in hierarchical modeling, temporal context, and generalization across forecasting tasks.
+  label: Explore time-series research
+  url: /research/#time-series
+- title: Reliable language models
+  text: Understanding when language models make unsupported claims, and how retrieval, evaluation, and post-training can improve their behavior.
+  label: Read about HalluDetect
+  url: /research/halludetect/
+- title: Efficient deep learning
+  text: Connecting modeling decisions to practical constraints, from quantization and low-rank adaptation to memory layouts and GPU computation.
+  label: Explore systems projects
+  url: /projects/#systems

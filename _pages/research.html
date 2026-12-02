@@ -1,0 +1,10 @@
+---
+layout: page
+title: Research
+eyebrow: Representations, reliability & learning
+description: I study how models learn from sequential data, and how to make their representations and outputs useful in practice.
+permalink: /research/
+---
+<section aria-labelledby="time-series"><h2 id="time-series">Sequence & time-series modeling</h2><div class="work-grid">{% assign ordered = site.work | sort: 'priority' %}{% for work in ordered %}{% if work.domain == 'time-series' %}{% include work-card.html work=work %}{% endif %}{% endfor %}</div></section>
+<section class="subheading" aria-labelledby="language-models"><h2 id="language-models">Language-model reliability & learning</h2><div class="work-grid">{% for work in ordered %}{% if work.domain == 'llm' %}{% include work-card.html work=work %}{% endif %}{% endfor %}</div></section>
+<p class="personal-note">Research projects are distinguished from peer-reviewed work. See the <a href="{{ '/publications/' | relative_url }}">publication list</a> for papers and preprints.</p>

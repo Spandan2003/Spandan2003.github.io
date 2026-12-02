@@ -1,32 +1,7 @@
-<!DOCTYPE html>
-<html>
-  
-  <head>
-    {% include head.html %}
-    {% include scripts/mathjax.html %}
-    {% seo %}
-  </head>
-
-  <body class="{% if site.navbar_fixed %}fixed-top-nav{% endif %} {% unless site.footer_fixed %}sticky-bottom-footer{% endunless %}">
-
-    <!-- Header -->
-
-    {% include header.html %}
-
-    <!-- Content -->
-
-    <div class="container mt-5">
-      {{ content }}
-    </div>
-
-    <!-- Footer -->
-
-    {% include footer.html %}
-
-  </body>
-
-  {% include scripts/bootstrap.html %}
-  {% include scripts/mansory.html %}
-  {% include scripts/misc.html %}
-
+<!doctype html>
+<html lang="en">
+<head>{% include head.html %}</head>
+<body>{% include header.html %}
+<main id="main" tabindex="-1">{{ content }}</main>
+{% include footer.html %}</body>
 </html>

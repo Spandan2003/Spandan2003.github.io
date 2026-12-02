@@ -1,51 +1,35 @@
 ---
 layout: default
 ---
-
-<div class="post">
-
-  <header class="post-header">
-    <h1 class="post-title">
-     <!-- {% if site.title == "blank" %}<span class="font-weight-bold">{{ site.first_name }} {{ site.middle_name }} {{ site.last_name }}</span>{% else %}{{ site.title }}{% endif %} -->
-     <span class="font-weight-bold">{{ site.first_name }}{{ site.middle_name }} {{ site.last_name }}</span>
-    </h1>
-     <p class="desc" style="font-family: monospace;">{{ page.description }}</p>
-  </header>
-
-  <br>
-
-  <article>
-    {% if page.profile %}
-    <div class="profile float-{% if page.profile.align == 'left' %}left{% else %}right{% endif %}">
-      {% if page.profile.image %}
-        <img style="margin-{{page.profile.align}}: -1em; margin-bottom: 0.1em" src="{{ page.profile.image | prepend: '/assets/img/' | relative_url }}">
-      {% endif %}
-      {% if page.profile.address %}
-        <div class="address">
-          {{ page.profile.address }}
-        </div>
-      {% endif %}
-    </div>
-    {% endif %}
-
-    <div class="clearfix">
-      {{ content }}
-    </div>
-
-    <br>
-
-    {% if page.selected_papers %}
-      {% include selected_papers.html %}
-    {% endif %}
-
-    {% if page.social %}
-    <div class="social">
-      <div class="contact-icons">
-        {% include social.html %}
-      </div>
-      <div class="contact-note">{{ site.contact_note }}</div>
-    </div>
-    {% endif %}
-  </article>
-
+{% assign profile = site.data.profile %}
+<div class="shell">
+<section class="hero" aria-labelledby="intro-title">
+<div>
+<p class="eyebrow">Sequential data · Learning systems</p>
+<h1 id="intro-title">{{ profile.name }}</h1>
+<p class="hero-role">{{ profile.position }}</p>
+<p class="hero-affiliation">{{ profile.degree }}, {{ profile.affiliation }}<br>{{ profile.location }} · {{ profile.graduation }}</p>
+<p class="hero-intro">{{ profile.intro }}</p>
+<div class="actions"><a class="button" href="{{ '/research/' | relative_url }}">View research</a>{% if profile.cv_pdf %}<a class="button secondary" href="{{ profile.cv_pdf | relative_url }}">Download CV</a>{% else %}<a class="button secondary" href="{{ '/CV/' | relative_url }}">CV & background</a>{% endif %}</div>
+<div class="social-links"><a href="mailto:{{ profile.email }}">Email</a><a href="{{ profile.github }}">GitHub</a><a href="{{ profile.linkedin }}">LinkedIn</a></div>
+</div>
+<figure class="portrait-wrap"><img src="{{ profile.portrait | relative_url }}" alt="Spandan Anaokar" width="640" height="640" fetchpriority="high"><figcaption class="portrait-note"><span>Carnegie Mellon<br>Machine Learning</span><span>Pittsburgh, PA</span></figcaption></figure>
+</section>
+<section class="section" aria-labelledby="selected-work">
+<div class="section-heading"><div><p class="eyebrow">Research & engineering</p><h2 id="selected-work">Selected work</h2></div><a class="section-link" href="{{ '/projects/' | relative_url }}">All projects</a></div>
+<div class="work-grid">{% assign selected = site.work | where: 'featured', true | sort: 'priority' %}{% for work in selected %}{% include work-card.html work=work %}{% endfor %}</div>
+</section>
+<section class="section" aria-labelledby="directions"><div class="section-heading"><div><p class="eyebrow">Questions that guide my work</p><h2 id="directions">Research directions</h2></div></div>
+<div class="directions-grid">{% for direction in site.data.directions %}<div class="direction"><h3>{{ direction.title }}</h3><p>{{ direction.text }}</p><a href="{{ direction.url | relative_url }}">{{ direction.label }}</a></div>{% endfor %}</div>
+</section>
+<section class="section" aria-labelledby="papers"><div class="section-heading"><div><p class="eyebrow">Papers & preprints</p><h2 id="papers">Selected publications</h2></div><a class="section-link" href="{{ '/publications/' | relative_url }}">All publications</a></div>
+{% for paper in site.data.publications %}{% include publication.html paper=paper %}{% endfor %}
+</section>
+<section class="section" aria-labelledby="experience"><div class="section-heading"><div><p class="eyebrow">Across research & industry</p><h2 id="experience">Experience</h2></div><a class="section-link" href="{{ '/experience/' | relative_url }}">Full background</a></div>
+<div class="experience-layout"><ol class="timeline">{% for item in site.data.experience %}<li><span class="date">{{ item.dates }}</span><h3>{{ item.organization }}</h3><p class="role">{{ item.role }}</p><p class="summary">{{ item.summary }}</p></li>{% endfor %}</ol><div class="education-group">{% include education.html %}</div></div>
+</section>
+<section class="section" aria-labelledby="news"><div class="section-heading"><div><p class="eyebrow">Along the way</p><h2 id="news">Recent news</h2></div></div>
+<ul class="news-list">{% for item in site.data.news %}<li><time>{{ item.date }}</time><a href="{{ item.url | relative_url }}">{{ item.text }}</a></li>{% endfor %}</ul>
+<p class="personal-note">Away from models: chess, basketball, thriller novels, and anime. <a href="{{ '/about/' | relative_url }}">A little more about me</a>.</p>
+</section>
 </div>

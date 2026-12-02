@@ -1,0 +1,40 @@
+- title: "Noise injection in sequential models"
+  summary: "Experiments with perturbations to gradient updates in recurrent and Transformer models."
+  image: "/assets/img/research/noiseinject.png"
+  alt: "Sequence-model training illustration from the original project"
+  links: [{"label":"Report","url":"/assets/pdf/research/noiseinject.pdf"},{"label":"Code","url":"https://github.com/Nahush-27/Effect-of-Noise-Injection-in-Sequential-models"}]
+- title: "JPEG image compression"
+  summary: "A transform-and-reconstruction pipeline for studying frequency-domain compression and image quality."
+  image: "/assets/img/project/jpeg.png"
+  alt: "JPEG image compression project example"
+  links: [{"label":"Code","url":"https://github.com/Spandan2003/jpeg-image-compression"}]
+- title: "VanGoghAI"
+  summary: "VGG-based neural style transfer, balancing content features and Gram-matrix style objectives."
+  image: "/assets/img/project/vangogh.png"
+  alt: "Neural style-transfer output from VanGoghAI"
+  links: [{"label":"Code","url":"https://github.com/Spandan2003/neural-style-transfer-art"}]
+- title: "DeepCarlsen"
+  summary: "A learned chess-position evaluator combined with alpha–beta game-tree search."
+  image: "/assets/img/project/deepcarlsen.png"
+  alt: "DeepCarlsen chess project illustration"
+  links: [{"label":"Code","url":"https://github.com/Spandan2003/soc23-DeepCarlsen"}]
+- title: "Nano-optical measurement automation"
+  summary: "Instrumentation control connecting spectrometer acquisition to motorized positioning."
+  image: "/assets/img/research/automation.jpg"
+  alt: "Optical measurement setup from the original project"
+  links: [{"label":"Report","url":"/assets/pdf/research/automation_report.pdf"},{"label":"Code","url":"https://github.com/Spandan2003/Automating-Nano-Optical-Measurements"},{"label":"Slides","url":"/assets/pdf/research/automation_ppt.pptx"}]
+- title: "FPGA elevator controller"
+  summary: "A digital-system design project implementing elevator control logic."
+  image: "/assets/img/project/EE224.png"
+  alt: "Elevator controller project illustration"
+  links: [{"label":"Video","url":"/assets/img/project/EE224.mp4"},{"label":"Model","url":"https://circuitverse.org/users/174878/projects/elevator-82124d01-db64-422b-ae44-1a3ed5a752ea"}]
+- title: "Cell signaling dynamics"
+  summary: "Analysis of nonlinear feedforward and feedback behavior in regulatory pathways."
+  image: "/assets/img/project/PH567.png"
+  alt: "Regulatory pathway dynamics project illustration"
+  links: [{"label":"Report","url":"/assets/pdf/project/PH567.pdf"}]
+- title: "Early games"
+  summary: "Tic-Tac-Toe in PyGame and Bubble Trouble with Simplecpp graphics."
+  image: "/assets/img/project/tictactoe.png"
+  alt: "Tic-Tac-Toe project screenshot"
+  links: [{"label":"Tic-Tac-Toe code","url":"https://github.com/Spandan2003/tic-tac-toe-game"},{"label":"Tic-Tac-Toe video","url":"/assets/img/project/tictactoe_video.mp4"},{"label":"Bubble Trouble code","url":"https://github.com/Spandan2003/bubble-trouble-game"},{"label":"Bubble Trouble video","url":"/assets/img/project/bubble_vid.mp4"}]

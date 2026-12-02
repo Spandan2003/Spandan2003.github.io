@@ -1,0 +1,6 @@
+<article class="publication" id="{{ include.paper.id }}">
+<div class="pub-venue"><strong>{{ include.paper.venue }}</strong><span>{{ include.paper.year }} · {{ include.paper.type }}</span></div>
+<div><h3 class="pub-title"><a href="{{ include.paper.url }}">{{ include.paper.title }}</a></h3><p class="pub-authors">{{ include.paper.authors | replace: 'Spandan Anaokar', '<strong>Spandan Anaokar</strong>' }}</p>
+<div class="pub-links"><a href="{{ include.paper.url }}">Paper<span class="sr-only">: {{ include.paper.title }}</span></a>{% if include.paper.code %}<a href="{{ include.paper.code }}">Code<span class="sr-only">: {{ include.paper.title }}</span></a>{% endif %}{% if include.paper.case_study %}<a href="{{ include.paper.case_study | relative_url }}">Case study<span class="sr-only">: {{ include.paper.title }}</span></a>{% endif %}</div>
+<details class="citation"><summary>BibTeX<span class="sr-only">: {{ include.paper.title }}</span></summary><pre id="cite-{{ include.paper.id }}">{{ include.paper.bibtex | escape }}</pre><button class="copy-button" data-copy-citation="cite-{{ include.paper.id }}" hidden>Copy BibTeX</button><span class="copy-status" role="status" aria-live="polite"></span></details>
+</div></article>

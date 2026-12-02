@@ -1,0 +1,25 @@
+- organization: Carnegie Mellon University / Bosch AI
+  role: Research Intern
+  dates: May 2026–present
+  summary: Hierarchical sequence modeling for time-series forecasting with Prof. Albert Gu.
+  group: research
+- organization: CMU Auton Lab
+  role: Graduate Researcher
+  dates: January–April 2026
+  summary: Curriculum learning and multivariate time-series foundation modeling with Prof. Artur Dubrawski.
+  group: research
+- organization: Microsoft India Development Center
+  role: Data Science Intern
+  dates: May–July 2024
+  summary: Prototyped agentic telemetry diagnostics and explored privacy-oriented, on-device language-model inference.
+  group: industry
+- organization: NeuralThread.AI
+  role: Co-founder
+  dates: August 2023–March 2025
+  summary: Developed generative-vision workflows for apparel imagery, combining diffusion, segmentation, and super-resolution.
+  group: industry
+- organization: IIT Bombay
+  role: Undergraduate Researcher
+  dates: 2023–2025
+  summary: Temporal prediction and legal language-model reliability with Prof. Pushpak Bhattacharyya; sequence-model optimization with Prof. Ganesh Ramakrishnan.
+  group: research

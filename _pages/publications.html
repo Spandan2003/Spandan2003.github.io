@@ -1,0 +1,11 @@
+---
+layout: page
+title: Publications
+eyebrow: Papers & preprints
+description: Published work on language-model reliability and legal NLP, alongside a preprint on temporal prediction.
+permalink: /publications/
+---
+<section aria-labelledby="conference-papers"><h2 id="conference-papers">Conference papers</h2>{% for paper in site.data.publications %}{% if paper.type == 'Industry Track' %}{% include publication.html paper=paper %}{% endif %}{% endfor %}</section>
+<section class="subheading" aria-labelledby="workshop-papers"><h2 id="workshop-papers">Workshop papers</h2>{% for paper in site.data.publications %}{% if paper.type == 'Workshop' %}{% include publication.html paper=paper %}{% endif %}{% endfor %}</section>
+<section class="subheading" aria-labelledby="preprints"><h2 id="preprints">Preprints</h2>{% for paper in site.data.publications %}{% if paper.type == 'Preprint' %}{% include publication.html paper=paper %}{% endif %}{% endfor %}</section>
+<p class="personal-note">Ongoing research and course projects are described under <a href="{{ '/research/' | relative_url }}">Research</a> and <a href="{{ '/projects/' | relative_url }}">Projects</a>.</p>

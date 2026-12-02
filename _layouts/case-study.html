@@ -1,0 +1,11 @@
+---
+layout: default
+---
+<article class="shell page-shell">
+<nav class="case-breadcrumb" aria-label="Breadcrumb"><a href="{{ '/' | relative_url }}">Home</a> / <a href="{{ page.index_url | relative_url }}">{{ page.index_title }}</a> / {{ page.title }}</nav>
+<header class="case-heading"><p class="eyebrow">{{ page.category }} · {{ page.status }}</p><h1>{{ page.title }}</h1><p class="lead">{{ page.summary }}</p><div class="case-meta"><span>{{ page.affiliation }}</span><span>{{ page.dates }}</span><span>{{ page.role }}</span></div>
+{% if page.links.size > 0 %}<div class="actions">{% for link in page.links %}<a class="button {% unless forloop.first %}secondary{% endunless %}" href="{{ link.url | relative_url }}">{{ link.label }}</a>{% endfor %}</div>{% endif %}
+</header>
+<figure class="case-hero"><div class="work-figure" role="img" aria-label="{{ page.diagram_alt | escape }}">{% include diagram.html kind=page.diagram %}</div><figcaption>{{ page.caption }}</figcaption></figure>
+<div class="case-layout"><div class="prose">{{ content }}</div><aside class="case-aside" aria-label="On this page"><h2>On this page</h2><ul>{% for section in page.sections %}<li><a href="#{{ section.id }}">{{ section.title }}</a></li>{% endfor %}</ul><p class="subheading"><a href="{{ page.index_url | relative_url }}">Explore more {{ page.index_title | downcase }}</a></p></aside></div>
+</article>
